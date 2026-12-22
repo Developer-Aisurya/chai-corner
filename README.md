@@ -2,7 +2,7 @@
 
 > A demo website for a fictional local tea shop, built with plain HTML and CSS.
 
-🔗 **Live demo:** [your-live-link-here]
+🔗 **Live demo:** https://developer-aisurya.github.io/chai-corner
 
 ## 👋 About
 
